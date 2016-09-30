@@ -1,0 +1,1 @@
+import numpy as np\n\n# Experiment 6\nprint(f'Experiment 6')\n
